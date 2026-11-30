@@ -1,0 +1,41 @@
+name: Cyber Security Challenge Belgium
+edition: '2027'
+series: cyber-security-challenge-belgium
+type: ctf
+start_date: 2027-03-20
+end_date: 2027-03-20
+region: nationwide
+format: in-person
+organizer: Cyber Security Challenge Belgium
+themes:
+  - cybersecurity
+audience: students
+languages:
+  - EN
+url: https://www.cybersecuritychallenge.be/
+source_url: https://www.cybersecuritychallenge.be/
+description:
+  National student capture-the-flag in a new format, in which teams qualify by building an original
+  challenge and the selected teams solve each other's and experts' challenges at a one-day on-site
+  final.
+recurring: true
+published: false
+review:
+  The date of the final is confirmed on the organiser's page, but the place is not, as the page
+  says 'Venue TBD'. Publish once the venue is announced, and set city and region then.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-11-30
+notes:
+  "From cybersecuritychallenge.be, opened 30 Nov 2026: 'Edition 2027', submissions open 1 January
+  2027, submissions close 28 February 2027, finals 20 March 2027, '20 March 2027 - Venue TBD'.
+  start_date is the on-site final, as in the 2026 listing. New format: teams of 3 or 4 register
+  before the submission deadline and submit one original CTF challenge; a jury selects the
+  finalists, who get a seven-day fix window in the first week of March and then compete on-site on
+  peer-created and expert challenges, with the prize ceremony the same day. Prize pool to be
+  announced. Eligibility on the page is only the labels '18+' and 'Belgian academic institution';
+  the 'Who can join?' FAQ answer could not be read, so audience students follows those labels and
+  the 2026 edition. region is set to nationwide only because the field is required and no city is
+  known; the 2026 final was in Brussels. The organiser is written as the page names it; the 2026
+  listing adds NVISO and the Centre for Cybersecurity Belgium, which this page text did not
+  confirm. Language not stated; EN assumed from the page."
