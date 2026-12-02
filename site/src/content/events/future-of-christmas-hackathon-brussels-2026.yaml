@@ -1,5 +1,7 @@
 name: Future of Christmas Hackathon
 type: hackathon
+start_date: 2026-12-19
+end_date: 2026-12-19
 city: Brussels
 region: brussels
 venue: Betacowork, Rue des Pères Blancs 4, 1040 Brussels
@@ -19,17 +21,19 @@ description:
   parents, building with new technology in teams. No coding experience needed.
 published: false
 review:
-  The page only says 'December 19th', with no year, weekday or times, so the start date is left
-  out. It is very likely 19 December 2026 (the event shows as upcoming on Luma's Brussels page). It
-  is also a family build afternoon with no judging or pitches mentioned, so a curator should decide
-  whether it belongs.
-confidence: low
+  The date is now confirmed (19 December 2026, from the structured data of the Luma page), but it is
+  a family build afternoon with no judging or pitches mentioned, and joining needs host approval,
+  so a curator should decide whether it belongs.
+confidence: medium
 listed_by: crawler
-checked_on: 2026-11-20
+checked_on: 2026-12-01
 notes:
   'Luma page opened 20 Nov 2026, found through luma.com/brussels. Presented by Seven Events (the
   organiser of Hack the Rails), hosted by Betacowork. Ages 8 and up, kids and parents together, one
   signup per attendee, registration subject to host approval. Free, food and drinks covered by
   sponsors. Partners named: Maker Camp (200 Minecraft Education licences) and Stripe; Collibra,
   Lego, Discord and Lovable are named as possible partners only. Language not stated; EN assumed
-  from the page text. If confirmed, set start_date and end_date to 2026-12-19.'
+  from the page text. If confirmed, set start_date and end_date to 2026-12-19. Re-checked 1 Dec 2026: the visible
+  text still says only December 19th, but the structured data in the page source (schema.org
+  startDate and endDate) gives 2026-12-19, 13:00 to 18:30 Brussels time, so start_date and
+  end_date were added. Same venue, still Request to Join, no cancellation notice.'

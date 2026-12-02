@@ -1,6 +1,8 @@
 name: '#Hack Kempen'
 series: hack-kempen
 type: hackathon
+start_date: 2027-02-17
+end_date: 2027-03-25
 city: Geel
 region: flanders
 venue: Innovatiecampus Geel
@@ -18,11 +20,13 @@ description: Regional hackathon for the Kempen bringing students and professiona
   challenges.
 recurring: true
 published: false
-review: Programme dates seen (17 Feb to 25 Mar 2027, six evenings) but no venue, no registration and an unclear format; organiser status uncertain
+review: Dates are on the organiser's page (six evenings, 17 Feb to 25 Mar 2027) but there is no 2027
+  venue and no registration yet, only a newsletter sign-up. Six evenings spread over six weeks is
+  also an unusual format, so a curator should decide whether it belongs.
 confidence: low
 listed_by: crawler
-checked_on: 2026-10-25
+checked_on: 2026-12-01
 notes:
   "No exact date: site only says the next hackathon is planned for February/March 2027, preceded
   by a 'Hackademy' in late October 2026. Venue is that of the last edition (25-26 March 2023), not
-  confirmed for 2027. Update 25 Oct 2026: site now lists a 2027 programme of six evenings (17 Feb case explanation, 25 Feb ideation, 4 Mar business model canvas, 11 Mar hacking evening, 18 Mar pitching, 25 Mar jury and closing). The page calls them Thursdays but 17 Feb 2027 is a Wednesday, so dates need confirming. No venue or registration given; the page also says the 2025 edition was cancelled."
+  confirmed for 2027. Update 25 Oct 2026: site now lists a 2027 programme of six evenings (17 Feb case explanation, 25 Feb ideation, 4 Mar business model canvas, 11 Mar hacking evening, 18 Mar pitching, 25 Mar jury and closing). The page calls them Thursdays but 17 Feb 2027 is a Wednesday, so dates need confirming. No venue or registration given; the page also says the 2025 edition was cancelled. Re-checked 1 Dec 2026: the page now reads 'Woensdag 17/2/2027' followed by five Thursdays (25/2, 4/3, 11/3, 18/3, 25/3), so the weekday mismatch is gone and start_date and end_date were added. It says the format changes 'van 1 weekend naar 6 avonden'. Still no 2027 venue (the venue field is the 2023 one) and no registration, only 'schrijf je alvast in voor onze nieuwsbrief'."
