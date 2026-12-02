@@ -12,12 +12,12 @@ Read both before you start.
 
 Create a routine on claude.ai/code (or ask Claude to create one) with:
 
-| Setting    | Value                                                                              |
-| ---------- | ---------------------------------------------------------------------------------- |
-| Repository | `hackathonbe/hackathon.be`, with permission to push branches                       |
-| Schedule   | Daily, early morning (for example 06:00 Brussels time)                             |
-| Mode       | A fresh session on each run                                                        |
-| Prompt     | The text below                                                                     |
+| Setting    | Value                                                        |
+| ---------- | ------------------------------------------------------------ |
+| Repository | `hackathonbe/hackathon.be`, with permission to push branches |
+| Schedule   | Daily, early morning (for example 06:00 Brussels time)       |
+| Mode       | A fresh session on each run                                  |
+| Prompt     | The text below                                               |
 
 Prompt:
 
@@ -62,6 +62,11 @@ Cover these in every run:
    `game jam België`, `makeathon`, `ideathon`, `hackathon inschrijven`, `hackathon inscription`.
 3. **Events within the next 30 days** that are already listed: open their `source_url` and check
    that date, place and status (postponed, cancelled) still match.
+
+A hackathon is often one item inside something bigger: a day of a festival, a conference week or a
+pop-up village, or an event a venue hosts for someone else. When a calendar shows a multi-day event
+or links to an event's own website, open that website and its programme, and read the titles of the
+individual days. Do not stop at the calendar's summary, which can lag behind the programme.
 
 Only open pages. A search result snippet is not a confirmation. Every fact you write down must come
 from a page you opened.

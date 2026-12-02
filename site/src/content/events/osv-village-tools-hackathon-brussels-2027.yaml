@@ -1,0 +1,38 @@
+name: 'Hackathon: village tools (Open Source Village)'
+type: hackathon
+start_date: 2027-01-26
+end_date: 2027-01-26
+city: Brussels
+region: brussels
+venue: Commons Hub Brussels, Rue de la Madeleine 51, 1000 Brussels
+format: in-person
+organizer: Open Source Village / Commons Hub Brussels
+themes:
+  - open source
+  - community tools
+audience: application
+languages:
+  - EN
+url: https://opensourcevillage.org/program/2027/01/26
+source_url: https://opensourcevillage.org/program/2027/01/26
+description:
+  One-day hackathon on tools for the village itself, held on the second day of Open Source
+  Village, a twelve-day pop-up for the open source community around FOSDEM.
+recurring: false
+published: false
+review: Name and date are on the organiser's programme, but the day page has no times and no
+  description of what is built or how teams work, so it is not yet clear this is a full hackathon
+  rather than a themed coworking day. Entry needs a paid village day pass, on application.
+confidence: medium
+listed_by: curator
+checked_on: 2026-12-02
+notes: "Reported by a curator on 2 Dec 2026 after the crawler missed it. Not on
+  commonshub.brussels/events itself: that page features 'Open Source Village 2027' (25 Jan to 5 Feb
+  2027), whose Commons Hub page (commonshub.brussels/events/osv-2027) still says the programme is
+  not published; the programme is on opensourcevillage.org. The day page reads 'Tue 26 Jan:
+  Hackathon: village tools', 'Week 1 · Theme day', hosted by Xavier, Friedger and Michal, with no
+  start or end time. Venue is taken from the village's home page, not the day page. Day pass 50 EUR
+  + VAT until 1 Jan, then 75 EUR; full pass 200 EUR + VAT; up to 100 people a day, on application.
+  Tickets: https://opensourcevillage.org/tickets?event=osv2027-jan26-cy4v. Language inferred. The
+  closing day (5 Feb) lists a 'Hack the Commons party' in the evening, which is a social, not a
+  hackathon."

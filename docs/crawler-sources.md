@@ -35,6 +35,8 @@ Pages that list several events.
 | [Eventbrite, hackathons in Brussels](https://www.eventbrite.com/d/belgium--brussel/hackathon/)                               | Search page                                                          |
 | [Eventbrite, hackathons in Brussels, alternative address](https://www.eventbrite.com.au/fr_BE/d/belgium--brussel/hackathon/) | Same search; opens when the address above is refused                 |
 | [Luma, Brussels](https://luma.com/brussels)                                                                                  | All Brussels events on Luma, not only AI                             |
+| [Commons Hub Brussels events](https://commonshub.brussels/events)                                                            | Community venue that hosts hackathons; open featured events too      |
+| [Open Source Village programme](https://opensourcevillage.org/)                                                              | Pop-up village at Commons Hub around FOSDEM; one page per day        |
 
 ## Yearly series
 
