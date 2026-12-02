@@ -60,6 +60,12 @@ Cover these in every run:
    `hackathon Belgium <month> <year>`, `hackathon Brussel`, `hackathon Gent`, `hackathon Antwerpen`,
    `hackathon Leuven`, `hackathon Liège`, `hackathon Namur`, `hackathon Charleroi`, `datathon`,
    `game jam België`, `makeathon`, `ideathon`, `hackathon inschrijven`, `hackathon inscription`.
+   Many events that work like a hackathon do not use the word. In every run, spend at least three
+   queries on other names: `hack day`, `hackfest`, `hack night`, `buildathon`, `build day`,
+   `build weekend`, `code sprint`, `codefest`, `vibe coding`, `innovation challenge`, `datasprint`,
+   `design sprint`, `challenge 48h`, `marathon de programmation`. Spend at least two on venues and
+   communities that host such events, for example `"Commons Hub" Brussels hack` or a `site:` search
+   on a page from the watch list.
 3. **Events within the next 30 days** that are already listed: open their `source_url` and check
    that date, place and status (postponed, cancelled) still match.
 
@@ -75,7 +81,11 @@ from a page you opened.
 
 Apply "What belongs on the site" in `listings.md`. In short: held in Belgium (online only if the
 organiser is Belgian and it targets people in Belgium), open to people outside the organising body,
-and a real hackathon, datathon, game jam, makeathon, ideathon, startup weekend or CTF. Skip
+and a real hackathon, datathon, game jam, makeathon, ideathon, startup weekend or CTF. Judge by
+what happens, not by the name: people build or design something together in a fixed, short time. A
+hack day or build weekend that works this way belongs, with `type: hackathon`. When the name fits
+but the page does not say what participants do, or the other way round, add it as a draft and say
+so in `review` rather than skipping it. Skip
 meetups, workshops, conferences with a side challenge, hackathons abroad and past events older than
 the first listings (April 2025).
 
