@@ -1,0 +1,38 @@
+name: Ruby for Good in Ghent
+edition: Belgium 2027
+type: hackathon
+start_date: 2027-02-01
+end_date: 2027-02-03
+city: Ghent
+region: flanders
+venue: JAM Ghent, Gaspar de Craeyerstraat 2, 9000 Ghent
+format: in-person
+organizer: Ruby for Good
+themes:
+  - open source
+  - Ruby
+  - software for nonprofits
+audience: open
+languages:
+  - EN
+url: https://rubyinghent.org
+source_url: https://rubyinghent.org
+description:
+  Three-day code retreat in Ghent in the days after FOSDEM, where Ruby programmers and other
+  volunteers build open-source software for nonprofit organisations.
+published: false
+review: Name, dates, venue and open registration are confirmed on the organiser's page, but it calls
+  itself a code retreat, not a hackathon, and mentions no teams competing, pitches or jury. A
+  curator should decide whether it belongs, as the Collabora hackfest after FOSDEM 2026 did.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-03
+notes:
+  "Found on the FOSDEM 2027 fringe list (fosdem.org/2027/fringe), opened 3 Dec 2026, which gives
+  1 to 3 February 2027, Ghent, registration required, free with donations accepted. rubyinghent.org
+  says 'Ruby for Good - Belgium 2027', February 1-3, 2027, at JAM Ghent, a 'three-day code retreat
+  to build software for good', with four projects named (CASA, Homeward Tails, Human Essentials,
+  CMES). The ticket page (ti.to/codeforgood/rubyinghent) gives 10:00 on 1 February to 15:00 on 3
+  February and the same address; ticket types, prices and whether sales are open could not be read.
+  Language not stated; EN assumed from the page. Whether it returns yearly is not stated, so
+  recurring is left out."
