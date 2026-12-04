@@ -26,7 +26,7 @@ review:
   so a curator should decide whether it belongs.
 confidence: medium
 listed_by: crawler
-checked_on: 2026-12-03
+checked_on: 2026-12-04
 notes:
   'Luma page opened 20 Nov 2026, found through luma.com/brussels. Presented by Seven Events (the
   organiser of Hack the Rails), hosted by Betacowork. Ages 8 and up, kids and parents together, one
@@ -36,4 +36,4 @@ notes:
   from the page text. If confirmed, set start_date and end_date to 2026-12-19. Re-checked 1 Dec 2026: the visible
   text still says only December 19th, but the structured data in the page source (schema.org
   startDate and endDate) gives 2026-12-19, 13:00 to 18:30 Brussels time, so start_date and
-  end_date were added. Same venue, still Request to Join, no cancellation notice. Re-checked 3 Dec 2026: still December 19th at Betacowork, Request to Join, no cancellation notice; no judging, pitches or prizes mentioned, only small gifts for everyone.'
+  end_date were added. Same venue, still Request to Join, no cancellation notice. Re-checked 3 Dec 2026: still December 19th at Betacowork, Request to Join, no cancellation notice; no judging, pitches or prizes mentioned, only small gifts for everyone. Re-checked 4 Dec 2026: still December 19th at Betacowork, Request to Join, no cancellation notice, no judging or prizes mentioned.'
