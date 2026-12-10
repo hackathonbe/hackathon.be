@@ -1,0 +1,30 @@
+name: Global Game Jam Gent
+edition: 2027 (2nd edition at Game Nest)
+series: global-game-jam-ghent
+type: game-jam
+start_date: 2027-01-29
+end_date: 2027-01-31
+city: Ghent
+region: flanders
+venue: Game Nest, Dendermondsesteenweg 48A
+format: in-person
+organizer: Game Nest
+themes:
+  - games
+audience: open
+url: https://www.gamenest.be/ggj/
+source_url: https://www.gamenest.be/ggj/
+description:
+  Ghent site of the worldwide game jam weekend, held at the Game Nest hub near Dampoort station
+  and open to first-timers and experienced developers.
+recurring: true
+published: true
+confidence: high
+listed_by: crawler
+checked_on: 2026-12-10
+notes: Read on gamenest.be/ggj on 10 Dec 2026. The page calls it "Global Game Jam @ Gent Game Nest",
+  second edition, 29 to 31 January 2027 (the Sunday is misprinted as 31/02). Address on the page is
+  Dendermondsesteenweg 48A/002, 9000 Gent. 25 EUR paid on arrival. The page says the jam is fully
+  booked; a waiting list is open and the registration deadline is 26 January, 12:00. Event
+  languages and an age limit are not stated. The globalgamejam.org pages for 2027 returned 403 and
+  were not read.

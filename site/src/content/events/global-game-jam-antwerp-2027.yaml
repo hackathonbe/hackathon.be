@@ -1,0 +1,31 @@
+name: Global Game Jam Antwerp
+edition: 2027 (17th Antwerp edition)
+series: global-game-jam-antwerp
+type: game-jam
+start_date: 2027-01-29
+end_date: 2027-01-31
+city: Antwerp
+region: flanders
+venue: Het Bos, Ankerrui 5-7
+format: in-person
+organizer: Global Game Jam Antwerp (powered by PreviewLabs, with REVEAL game studio)
+themes:
+  - games
+audience: open
+url: https://ggjantwerp.gamejam.be/
+source_url: https://ggjantwerp.gamejam.be/
+description:
+  Antwerp site of the worldwide game jam, where teams of two to six build a game around a secret
+  theme in one weekend. Beginners are welcome.
+recurring: true
+published: true
+confidence: high
+listed_by: crawler
+checked_on: 2026-12-10
+notes:
+  Dates, venue and openness read on ggjantwerp.gamejam.be on 10 Dec 2026. Friday doors at 16:00,
+  games finished Sunday 17:00, closing ceremony until 20:30. 35 EUR including meals and sleeping
+  space, about 40 participants expected. The page has a sign-up button but does not say whether
+  registration is open or when it closes. Event languages and an age limit are not stated (the
+  2026 listing had EN and NL, 18+). The page says there will also be sites in Ghent and Brussels.
+  The globalgamejam.org pages for 2027 returned 403 and were not read.
