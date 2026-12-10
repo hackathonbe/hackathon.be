@@ -1,0 +1,35 @@
+name: VIB.AI Hackathon
+edition: 1st edition (AI in Biology)
+type: hackathon
+start_date: 2027-06-28
+end_date: 2027-06-30
+city: Leuven
+region: flanders
+venue: AGORA, Edward van Evenstraat 4
+format: in-person
+organizer: VIB.AI (VIB Center for AI & Computational Biology)
+themes:
+  - AI
+  - biology
+  - genomics
+  - protein design
+  - neuroscience
+audience: professionals
+languages:
+  - EN
+url: https://vib.ai/en/events/hackathon
+source_url: https://vib.ai/en/events/hackathon
+description:
+  Three-day hackathon on AI in biology for PhD researchers, postdocs, technicians and other
+  research professionals, from VIB or from other research institutes. Teams form on the first day
+  and pitch on the last.
+published: true
+confidence: high
+listed_by: crawler
+checked_on: 2026-12-10
+notes:
+  Read on vib.ai/en/events/hackathon on 10 Dec 2026. The page says participants are welcome from
+  VIB and other research institutes, and that registration starts on 1 January 2027 through an
+  application form; no deadline, cost or selection rule is given, so `audience` may need to become
+  `application` once the form is live. Language is taken from the page being in English only; the
+  working language is not stated. Whether it will come back yearly is not said.
