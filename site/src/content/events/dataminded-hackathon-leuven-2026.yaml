@@ -1,0 +1,35 @@
+name: How Much Do You Bench? AI Hackathon for Data Engineers
+edition: XMas Edition
+series: dataminded-hackathon
+type: hackathon
+start_date: 2026-12-17
+end_date: 2026-12-17
+city: Leuven
+region: flanders
+venue: Dataminded HQ, Vismarkt 17, 3000 Leuven
+format: in-person
+organizer: Dataminded
+themes:
+  - AI
+  - data engineering
+audience: open
+languages:
+  - EN
+url: https://event.dataminded.com/ai-hackathon-for-data-engineers-xmas-edition
+source_url: https://event.dataminded.com/ai-hackathon-for-data-engineers-xmas-edition
+description:
+  Free evening hackathon for data engineers at Dataminded in Leuven. Everyone builds an agent around
+  the same locked language model to solve data engineering tasks, and the runs are scored
+  automatically.
+published: true
+confidence: high
+listed_by: crawler
+checked_on: 2026-12-04
+notes:
+  "Found through a search result pointing to an ITdaily event notice, then the organiser's page was
+  opened 4 Dec 2026. It gives 17 December 2026, 18:00 to 22:00, Leuven (Vismarkt 17, Dataminded HQ),
+  free, an 'open hackathon', sign-up by form, seats limited, come solo or with friends, food and
+  drinks included. The ITdaily notice says 5pm to 10pm instead. The highest automatic score wins;
+  no jury or pitches. The page also presents it as a way to meet the company, which is hiring.
+  Same series as the Antwerp evening of 26 August 2026 (dataminded-hackathon-antwerp-2026.yaml).
+  Language not stated; EN taken from the page. No sign-up deadline given."
