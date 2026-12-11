@@ -24,7 +24,7 @@ description:
 published: true
 confidence: high
 listed_by: crawler
-checked_on: 2026-12-04
+checked_on: 2026-12-11
 notes:
   "Found through a search result pointing to an ITdaily event notice, then the organiser's page was
   opened 4 Dec 2026. It gives 17 December 2026, 18:00 to 22:00, Leuven (Vismarkt 17, Dataminded HQ),
@@ -32,4 +32,4 @@ notes:
   drinks included. The ITdaily notice says 5pm to 10pm instead. The highest automatic score wins;
   no jury or pitches. The page also presents it as a way to meet the company, which is hiring.
   Same series as the Antwerp evening of 26 August 2026 (dataminded-hackathon-antwerp-2026.yaml).
-  Language not stated; EN taken from the page. No sign-up deadline given."
+  Language not stated; EN taken from the page. No sign-up deadline given. Re-checked 11 Dec 2026, same date, time and address, no cancellation or sold-out notice."
