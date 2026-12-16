@@ -1,0 +1,38 @@
+name: 'Open Source Village Hackathon: village tools'
+type: hackathon
+start_date: 2027-01-26
+end_date: 2027-01-26
+city: Brussels
+region: brussels
+venue: Commons Hub Brussels, Rue de la Madeleine 51, 1000 Brussels
+format: in-person
+organizer: Open Source Village
+themes:
+  - open source
+  - community tools
+languages:
+  - EN
+url: https://opensourcevillage.org/program/2027/01/26
+source_url: https://opensourcevillage.org/program/2027/01/26
+description:
+  Hackathon day at Open Source Village, a two-week gathering of the open source community in
+  Brussels around FOSDEM, where participants build tools for the village itself.
+published: false
+review:
+  Name, date and place are confirmed on the organiser's site, but it is one theme day inside a paid
+  two-week community gathering, and the page gives no times, format, teams, judging or prizes. A
+  curator should decide whether it belongs, as with Ruby for Good in Ghent.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-16
+notes:
+  "Found on the FOSDEM 2027 fringe list (fosdem.org/2027/fringe), opened 16 Dec 2026, which lists
+  Open Source Village, 25 January to 5 February 2027, Commons Hub Brussels. opensourcevillage.org
+  gives the same dates and the address Rue de la Madeleine 51, 1000 Brussels, a capacity of 100
+  people a day, and a programme with 'Hackathon: village tools' on Tuesday 26 January 2027, hosted
+  by Xavier, Friedger and Michal (first names only). The day page
+  (opensourcevillage.org/program/2027/01/26) gives a day pass at 50 euro plus VAT, early bird until
+  1 January, then 75 euro, and a full pass at 200 euro plus VAT. No start or end time, no
+  description of the hackathon beyond its title, no eligibility rules; anyone can apparently buy a
+  pass, so audience is left out. The ticket page could not be read. Language not stated; EN taken
+  from the site."

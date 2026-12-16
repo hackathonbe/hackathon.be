@@ -1,0 +1,29 @@
+name: Hack Your Future - Capture The Flag
+type: ctf
+start_date: 2026-03-22
+end_date: 2026-03-22
+city: Brussels
+region: brussels
+venue: Epitech Bruxelles
+format: in-person
+organizer: HackYourFuture Belgium
+themes:
+  - cybersecurity
+url: https://www.eventbrite.com/e/hack-your-future-capture-the-flag-tickets-1982667243096
+source_url: https://www.eventbrite.com/e/hack-your-future-capture-the-flag-tickets-1982667243096
+description:
+  One-day capture-the-flag event organised by the coding school HackYourFuture Belgium at Epitech
+  in Brussels.
+published: false
+review:
+  Past event. The ticket page does not say who could take part (it may have been for HackYourFuture
+  students only) and does not state the year, which is inferred. A curator should confirm openness
+  and the year before publishing.
+confidence: low
+listed_by: crawler
+checked_on: 2026-12-16
+notes: "Found through a search on 16 Dec 2026; the Eventbrite page was opened the same day. It gives
+  'Sunday, March 22, 10 AM to 5 PM', Epitech Bruxelles, organiser HackYourFuture Belgium, 'Sales
+  ended'. The year is not printed: 2026 is inferred because 22 March falls on a Sunday in 2026 (not
+  in 2025 or 2027) and the page footer reads 2026. Audience, price, language and format of the CTF
+  are not stated; in-person is taken from the venue being listed. Whether it recurs is unknown."
