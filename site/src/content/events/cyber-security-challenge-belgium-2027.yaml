@@ -4,7 +4,9 @@ series: cyber-security-challenge-belgium
 type: ctf
 start_date: 2027-03-20
 end_date: 2027-03-20
-region: nationwide
+city: Brussels
+region: brussels
+venue: Event Lounge
 format: in-person
 organizer: Cyber Security Challenge Belgium
 themes:
@@ -20,12 +22,13 @@ description:
   final.
 recurring: true
 published: false
-review:
-  The date of the final is confirmed on the organiser's page, but the place is not, as the page
-  says 'Venue TBD'. Publish once the venue is announced, and set city and region then.
+review: The venue is now announced, as the organiser's page gives '20 March 2027 · Event Lounge,
+  Brussels', so city, region and venue were set on 14 Dec 2026. Left as a draft for a curator to
+  publish; the 'Who can join?' answer could still not be read, so eligibility rests on the labels
+  '18+' and 'Belgian academic institution'.
 confidence: medium
 listed_by: crawler
-checked_on: 2026-11-30
+checked_on: 2026-12-14
 notes:
   "From cybersecuritychallenge.be, opened 30 Nov 2026: 'Edition 2027', submissions open 1 January
   2027, submissions close 28 February 2027, finals 20 March 2027, '20 March 2027 - Venue TBD'.
@@ -38,4 +41,9 @@ notes:
   the 2026 edition. region is set to nationwide only because the field is required and no city is
   known; the 2026 final was in Brussels. The organiser is written as the page names it; the 2026
   listing adds NVISO and the Centre for Cybersecurity Belgium, which this page text did not
-  confirm. Language not stated; EN assumed from the page."
+  confirm. Language not stated; EN assumed from the page. Re-checked 14 Dec 2026, the page no
+  longer says 'Venue TBD' and gives '20 March 2027 · Event Lounge, Brussels'; no street address is
+  given. The earlier remarks in this note about the unknown place and region nationwide are
+  outdated. Same submission dates (1 January to 28 February 2027). The page also announces a
+  separate Community CTF on 25 March 2027, drafted as
+  cyber-security-challenge-community-ctf-2027.yaml."

@@ -1,0 +1,42 @@
+name: Cyber Security Challenge Belgium Community CTF
+edition: '2027'
+series: cyber-security-challenge-community-ctf
+type: ctf
+start_date: 2027-03-25
+end_date: 2027-03-25
+region: nationwide
+venue: Local hubs around Belgium, hosted by student clubs, schools, organisations and companies
+format: in-person
+organizer: Cyber Security Challenge Belgium
+themes:
+  - cybersecurity
+audience: open
+languages:
+  - EN
+url: https://cybersecuritychallenge.be/community/
+source_url: https://cybersecuritychallenge.be/community/
+description:
+  Casual afternoon and evening capture-the-flag held in local hubs around Belgium the week after
+  the Cyber Security Challenge finals. Anyone curious about security can join, with no scoreboard
+  and no experience needed.
+published: false
+review:
+  Name, date and openness are confirmed on the organiser's pages, but the hub locations are not
+  published yet (spots can be claimed from 15 February), and it is a non-competitive CTF with no
+  scoreboard, so a curator should decide whether it belongs and whether it should be a separate
+  listing from the main challenge.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-14
+notes: "From cybersecuritychallenge.be and cybersecuritychallenge.be/community/, both opened 14 Dec
+  2026. The home page gives 'Thursday 25 March 2027 · 13:00 to 21:00 · The week after the finals',
+  in hubs across Belgium, for everyone interested in cyber security (students, former participants,
+  professionals, teachers). The community page gives 'Thursday, March 25, 13:00-21:00' without the
+  year and is labelled Community CTF 2027. Hubs are hosted by student clubs, schools, organisations
+  and companies; no cities are listed yet. To join, people create an account on the organiser's
+  platform and claim a spot at a hub from 15 February; some hubs have limited capacity, and joining
+  on the day is possible where there is room. Non-competitive, no scoreboard, teams of four
+  encouraged, challenges taken from the finals. No cost mentioned. Whether hubs are in person only
+  was not stated in so many words; in-person follows from the hub set-up. Language not stated; EN
+  assumed from the page. Whether it comes back every year is not stated, so recurring is left out.
+  The main competition is cyber-security-challenge-belgium-2027.yaml."
