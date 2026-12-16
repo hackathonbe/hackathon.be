@@ -2,7 +2,10 @@ name: 'Military Medicine Hackathon: Prolonged Care'
 type: hackathon
 start_date: 2027-03-22
 end_date: 2027-03-23
-region: nationwide
+city: Bruges
+region: flanders
+venue: Cyber Defence Factory, Howest Campus, Rijselstraat 5, 8200 Brugge
+format: in-person
 organizer: Belgian Defence (Innovation for Defence / Inno4Def)
 themes:
   - defence
@@ -19,11 +22,12 @@ description:
   bringing military medical staff together with clinicians, engineers, companies and students.
 published: false
 review:
-  The page gives the dates (22-23 March 2027) and says who can take part, but no venue or city, and
-  registration is only an early-interest list so far.
+  Was kept as a draft because the organiser's page gave no place. On 12 Dec 2026 the page names the
+  Cyber Defence Factory on the Howest campus in Bruges and takes applications, so name, dates, place
+  and openness are now all on the organiser's page. Left as a draft for a curator to publish.
 confidence: medium
 listed_by: crawler
-checked_on: 2026-12-09
+checked_on: 2026-12-12
 notes:
   Found on the Inno4Def events page (listed as 'MMH'), then opened inno4def.be/mmh/ on 2026-11-11.
   Open to Belgian Defence medical staff, civilian clinicians, MedTech and drone companies, software
@@ -36,4 +40,10 @@ notes:
   aggregator page hackathonhub.eu/events/military-medicine-hackathon-bruges-2027 says Bruges,
   onsite, organised by Hack Belgium Labs for Belgian Defence, applicants screened, up to 20
   students, teams of up to 6, registration deadline 4 March 2027; none of that is on the
-  organiser's page yet, so city is still left out.
+  organiser's page yet, so city is still left out. Re-checked 12 Dec 2026, inno4def.be/mmh/ now
+  gives 'Cyber Defence Factory in Bruges, Howest Campus', address Rijselstraat 5, 8200 Brugge, dates
+  22-23 March 2027, and an 'Apply now' form with individual registration. City, region, venue and
+  format were added from that page. The page says it is open to anyone who wants to work on
+  prolonged care, that participation is free with meals included, that at most 3 people from one
+  company can take part, and that there are no prizes for now. No application deadline and no
+  selection process are stated on the organiser's page.
