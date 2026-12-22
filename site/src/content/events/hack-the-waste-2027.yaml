@@ -1,0 +1,35 @@
+name: Hack the Waste
+edition: 10th edition
+series: hack-the-waste
+type: hackathon
+start_date: 2027-04-16
+end_date: 2027-04-17
+region: nationwide
+format: online
+organizer: Belgium Campus ITversity, UCLL, Hack Tribe, University of Latvia, Atlas University
+themes:
+  - waste management
+  - sustainability
+audience: students
+url: https://hackthewaste.com/
+source_url: https://hackthewaste.com/
+description: 24-hour online hackathon in which international student teams work on a waste management challenge; UCLL in Leuven is one of the organising schools.
+recurring: true
+published: false
+review:
+  Online only and aimed at students of an international group of schools, not specifically at
+  people in Belgium. A curator should decide whether it belongs, and whether students from
+  outside the partner schools can register.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-22
+notes:
+  Found 22 Dec 2026. hackthewaste.com gives the 10th edition on 16 to 17 April 2027, registration
+  until 11 April 2027, with Belgium Campus ITversity (South Africa), UCLL (Belgium), Hack Tribe,
+  University of Latvia and Atlas University (Turkey) as organising partners; it speaks of virtual
+  teams but does not state an eligibility rule. The UCLL page https://www.ucll.be/en/node/953
+  calls it a 24-hour online hackathon starting Friday 16 April 2027 at 13:00 Leuven time, free,
+  for students of UCLL and partner schools (it lists Hanze Groningen, Belgium Campus ITversity,
+  Riga BA School of Business and Finance, UNESP and Grupo Integrado, UCN); that page gives the
+  end date as '17 April, 2026', which looks like a typo. Languages not stated. Region set to
+  nationwide because there is no venue.
