@@ -1,0 +1,39 @@
+name: Global Game Jam Mons
+edition: 2027 (GGJ27 - CGAcademy)
+series: global-game-jam-mons
+type: game-jam
+start_date: 2027-01-29
+end_date: 2027-01-31
+city: Mons
+region: wallonia
+venue: HELHa, 159 chaussée de Binche, 7000 Mons
+format: hybrid
+organizer: CG Academy, at HELHa (Haute École Louvain en Hainaut)
+themes:
+  - game development
+languages:
+  - FR
+url: https://globalgamejam.org/jam-sites/2027/ggj27-cgacademy
+source_url: https://globalgamejam.org/jam-sites/2027/ggj27-cgacademy
+description:
+  Mons site of the worldwide 48-hour game jam, run by CG Academy on the HELHa campus for its
+  students and for game professionals from outside the school. Free, with registration required.
+recurring: true
+published: true
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-23
+notes:
+  "Found on the official 2027 jam site list (globalgamejam.org/jam-sites/2027?country=BE), opened
+  in a browser on 23 Dec 2026; it lists three Belgian sites: Mons, Antwerp and Gent. The Mons site
+  page gives 29 to 31 January 2027, start Friday 16:00 (the description says 17:00), end Sunday
+  19:00, the address 159 Chaussée de Binche, HELHa, HE1, 2nd floor, 7000 Mons, site type hybrid,
+  language French, 18+ only, no entrance fee, capacity 300, 'Pro & Students only'. Its description
+  says CG Academy students can sleep on site, that externals (professionals) can also take part,
+  and welcomes people from Belgium, France or elsewhere. The registration form (cgacademy.be/ggj,
+  a Microsoft form, opened but not filled in) offers the choices CG Academy student or graduate,
+  HELHa student, video game professional, and 'others (subject to moderation, see rules)'; the
+  rules were not found. It gives the end date as 31/04/27, a typo. audience is left out because
+  none of the values fits: students of the host school and professionals register freely, others
+  are moderated. The 2026 listing named HELHa as organiser; the 2027 page names only CG Academy
+  (site organiser 'cyrils')."
