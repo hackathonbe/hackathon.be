@@ -1,0 +1,40 @@
+name: Matrix Community Hackathon and Lounge
+type: hackathon
+start_date: 2027-01-29
+end_date: 2027-01-29
+city: Brussels
+region: brussels
+venue: Hackerspace Brussels (HSBXL), Rue Osseghem 53, 1080 Molenbeek
+format: in-person
+organizer: Matrix.org Foundation
+themes:
+  - open source
+  - Matrix protocol
+  - messaging
+audience: open
+languages:
+  - EN
+url: https://matrix.org/blog/2026/12/matrix-at-fosdem-2027/
+source_url: https://matrix.org/blog/2026/12/matrix-at-fosdem-2027/
+description:
+  Community hack day on the Friday before FOSDEM for people working with the Matrix open messaging
+  protocol. Teams form around registered topics in the first hour, newcomers get help from
+  experienced contributors, and the day closes with a livestreamed show-and-tell.
+recurring: true
+published: true
+confidence: high
+listed_by: crawler
+checked_on: 2026-12-26
+notes:
+  "Found through a search result (fosswire.org, opened) that points to the Matrix.org blog post
+  'Matrix at FOSDEM 2027', published 17 Dec 2026 and opened on 26 Dec 2026. Its heading is 'Friday,
+  29th January - Community Hackathon and Lounge'; it gives 10:00 to 18:00 CET, HSBXL, Rue Osseghem
+  53, 1080 Molenbeek, says anyone interested is welcome, and links a registration and topics form
+  (matrix-foundation.getgrist.com, not opened). No registration deadline and no price in the post.
+  The HSBXL page (hsbxl.be/events/byteweek/2027/matrix-community-event/, opened) lists a 'Matrix
+  community event' on Friday 29 January 2027, 09:00 to 19:00, price free, 'details to follow'. The
+  FOSDEM 2027 fringe list (fosdem.org/2027/fringe/, opened) does not list it yet. The year 2027 is
+  not written next to the date in the blog post; it follows from the post's title and the HSBXL
+  page. Language is not stated; EN taken from the post. Same event as
+  matrix-community-hackathon-fosdem-2026.yaml a year on; that file has no series, so none is set
+  here. city is Brussels as in the 2026 file; the address is in Molenbeek-Saint-Jean."
