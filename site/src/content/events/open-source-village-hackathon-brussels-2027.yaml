@@ -24,7 +24,7 @@ review:
   curator should decide whether it belongs, as with Ruby for Good in Ghent.
 confidence: medium
 listed_by: crawler
-checked_on: 2026-12-16
+checked_on: 2026-12-27
 notes:
   "Found on the FOSDEM 2027 fringe list (fosdem.org/2027/fringe), opened 16 Dec 2026, which lists
   Open Source Village, 25 January to 5 February 2027, Commons Hub Brussels. opensourcevillage.org
@@ -35,4 +35,7 @@ notes:
   1 January, then 75 euro, and a full pass at 200 euro plus VAT. No start or end time, no
   description of the hackathon beyond its title, no eligibility rules; anyone can apparently buy a
   pass, so audience is left out. The ticket page could not be read. Language not stated; EN taken
-  from the site."
+  from the site. Re-checked 27 Dec 2026, a month before the event, the day page still shows
+  'Hackathon, village tools' on 26 January with the same hosts and prices, and no change or
+  cancellation; it now also lists an evening salon from 18:30 to 20:00 and a 3-day pass at 100 euro
+  plus VAT."

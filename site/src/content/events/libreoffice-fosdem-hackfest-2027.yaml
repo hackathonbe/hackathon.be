@@ -1,0 +1,41 @@
+name: LibreOffice FOSDEM Hackfest
+type: hackathon
+start_date: 2027-02-01
+end_date: 2027-02-01
+city: Brussels
+region: brussels
+venue: Bedford Hotel, Rue du Midi 135, 1000 Brussels
+format: in-person
+organizer: The Document Foundation (LibreOffice)
+themes:
+  - open source
+  - office suite
+  - LibreOffice
+audience: open
+url: https://wiki.documentfoundation.org/Events/FOSDEM2027
+source_url: https://fosdem.org/2027/fringe/
+description:
+  One-day hackfest for people working on the LibreOffice office suite, held in Brussels on the
+  Monday after FOSDEM. Free, with registration.
+published: false
+review:
+  Name, date, place and free registration without restrictions are confirmed on the FOSDEM fringe
+  list, but the event's own page refused to open, so times, programme and how to register are
+  unknown. It is a hackfest (contributor sprint), not a competition; the 2026 Collabora hackfest at
+  the same hotel is published, Ruby for Good in Ghent is a draft. A curator should decide.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-27
+notes:
+  "From the FOSDEM 2027 fringe list (fosdem.org/2027/fringe/), opened on 27 Dec 2026. Its row reads
+  'LibreOffice FOSDEM Hackfest', Bedford Hotel, Rue du Midi 135, 1000 Bruxelles, Belgium, starts and
+  ends 2027-02-01, cost 'Free, upon registration', registration 'No restrictions', contact at
+  documentfoundation.org. The row links to wiki.documentfoundation.org/Events/FOSDEM2027, which
+  answered 'Access Denied' (bot protection) to both a plain fetch and a browser, so nothing comes
+  from that page. organizer is taken from the link and the contact address, not from a statement on
+  the page. audience open rests on 'No restrictions'. No times and no working language are given, so
+  languages is left out. Collabora ran a two-day hackfest at the same hotel on 2 and 3 February 2026
+  (collabora-hackfest-fosdem-2026.yaml); its page (collaboraoffice.com/events/
+  collabora-office-fosdem-fringe-hackfest/, opened) still shows the 2026 dates, and the fringe list
+  does not mention Collabora for 2027. Whether this is the same event under another name is not
+  known, so no series is set."
