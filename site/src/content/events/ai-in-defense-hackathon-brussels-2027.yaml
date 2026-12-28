@@ -1,0 +1,36 @@
+name: AI in Defense Hackathon Brussels
+type: hackathon
+start_date: 2027-02-26
+end_date: 2027-02-28
+city: Brussels
+region: brussels
+format: in-person
+organizer: European Defense Tech Hub (EDTH)
+themes:
+  - defence
+  - AI
+  - dual-use
+audience: application
+url: https://events.eurodefense.tech/ai-in-defense-2027
+source_url: https://events.eurodefense.tech/ai-in-defense-2027
+description:
+  Three-day hackathon on artificial intelligence for defence and dual-use technology, with
+  challenges set by the organisers, mentors and a demo day on Sunday. Free for hackers, who apply
+  and are selected.
+published: true
+confidence: high
+listed_by: crawler
+checked_on: 2026-12-24
+notes:
+  "Found on the European Defense Tech Hub calendar on Luma (luma.com/eurodefensetech), opened in a
+  browser on 24 Dec 2026. The Luma calendar entry shows a placeholder date of 26 December 2026; the
+  event page it links to (events.eurodefense.tech/ai-in-defense-2027) gives Fri 26 Feb 13:00 to
+  Sun 28 Feb 2027 17:00 CET in the title, the date box, the text and the agenda. Place: 'Brussels,
+  Belgium', venue to be announced. Tickets: Hacker (free, apply, approval required), Mentor (free,
+  approval required), Visitor (150 euro, approval required; EDTH Community members can visit the
+  Sunday demo day). The page expects 200+ hackers from across Europe and says teams may bring
+  their own project. format is in-person because the page describes doors, dinner and on-site
+  hacking and mentions no online option. languages is left out: the page is in English but does
+  not state a working language. No series set: the March 2026 EDTH event in Brussels had a
+  different name (european-defense-tech-hackathon-brussels-2026.yaml, which has no series
+  either)."
