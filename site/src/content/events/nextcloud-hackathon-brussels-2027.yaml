@@ -1,0 +1,35 @@
+name: NextCloud hackathon and plugin workshops
+type: hackathon
+start_date: 2027-01-28
+end_date: 2027-01-28
+city: Brussels
+region: brussels
+venue: Hackerspace Brussels (HSBXL)
+format: in-person
+organizer: Nextcloud developers, hosted by Hackerspace Brussels (HSBXL)
+themes:
+  - open source
+  - Nextcloud
+url: https://hsbxl.be/events/byteweek/2027/nextcloud-hackathon/
+source_url: https://hsbxl.be/events/byteweek/2027/nextcloud-hackathon/
+description:
+  Afternoon and evening of hacking on Nextcloud at Hackerspace Brussels in the days before FOSDEM,
+  with workshops on building Nextcloud plugins.
+published: false
+review:
+  Name, date and place are confirmed on the host's page, but the page says 'Details to follow' and
+  does not say who can take part or how to register. It is also partly a workshop; a curator should
+  decide whether it belongs.
+confidence: medium
+listed_by: crawler
+checked_on: 2026-12-26
+notes:
+  "Found through a search result (oazis.app, opened) that points to the HSBXL page, opened on 26
+  Dec 2026. The HSBXL page gives Thursday 28 January 2027, 13:00 to 21:00, at HSBXL, type
+  'hackathon', price free, part of Byteweek 2027 (28 to 30 January, with the Matrix community day
+  on 29 January and Bytenight on 30 January). It says Nextcloud and their developers organise a day
+  of hacking with plugin workshops on several tracks, and 'Details to follow'. No registration, no
+  eligibility, no language stated, so audience and languages are left out. The page gives no street
+  address; the Matrix.org blog gives HSBXL as Rue Osseghem 53, 1080 Molenbeek. Nothing about this
+  event was found on a Nextcloud page, and the FOSDEM 2027 fringe list does not list it. The name is
+  spelled as on the HSBXL page."

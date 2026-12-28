@@ -30,6 +30,7 @@ Pages that list several events.
 | [VLIR PhD events](https://phd.vlir.be/en/events/)                                                                            | Interuniversity research hackathons                                  |
 | [Open Knowledge Belgium](https://openknowledge.be/activities/)                                                               | Civic tech and open data                                             |
 | [Belgium Hacker Agenda](https://hackeragenda.be/)                                                                            | Hackerspace events; advertises RSS, ICS and a JSON API, not read yet |
+| [Hackerspace Brussels events](https://hsbxl.be/events/)                                                                      | Byteweek hack days before FOSDEM, late January                       |
 | [HackathonHub Europe](https://hackathonhub.eu/events)                                                                        | Aggregator with a loose definition of hackathon                      |
 | [dev.events, Belgium](https://dev.events/hackathons/EU/BE)                                                                   | Aggregator; mostly online events                                     |
 | [Eventbrite, hackathons in Brussels](https://www.eventbrite.com/d/belgium--brussel/hackathon/)                               | Search page                                                          |
