@@ -19,7 +19,7 @@ Pages that list several events.
 | [Cyber3Lab community calendar](https://www.cyber3lab.be/en/news/cybersecurity-ai-community-events)                           | Howest list of cybersecurity, AI and web3 events                     |
 | [PXL Digital external events](https://pxl-digital.pxl.be/x-talent/extern-events-26-27)                                       | A school's list of outside hackathons; new page each academic year   |
 | [FOSDEM fringe list](https://archive.fosdem.org/2026/fringe/)                                                                | Hack days and code sprints around FOSDEM, late January               |
-| [Global Game Jam site map](https://globalgamejam.org/map/2026)                                                               | Four Belgian sites in 2026                                           |
+| [Global Game Jam site list](https://globalgamejam.org/jam-sites/2027?country=BE)                                             | Three Belgian sites for 2027; needs a browser, plain fetch refused   |
 | [itch.io jams](https://itch.io/jams/upcoming)                                                                                | Brussels GameJam and the DAE jam were listed here                    |
 | [WALGA](https://www.walga.be/)                                                                                               | Walloon game industry: KISS Game Jam, Game Jam Franco-Belge          |
 | [Digital Wallonia agenda](https://www.digitalwallonia.be/fr/agenda/)                                                         | Walloon digital events                                               |
